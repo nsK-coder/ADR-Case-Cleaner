@@ -1,0 +1,16 @@
+drug,age,adverse_event,serious
+Amoxicillin,52,Rash,Yes
+amoxicillin,34,Nausea,No
+Amoxicillin,,Stomach pain,No
+Paracetamol,45,Rash,Yes
+paracetamol,28,Headache,No
+Paracetamol,67,Nausea,No
+Ibuprofen,41,Stomach pain,No
+IBUPROFEN,58,Rash,No
+Ibuprofen,23,Dizziness,No
+Metformin,,Vomiting,Yes
+Metformin,72,Diarrhoea,No
+Atorvastatin,45,Itching,Yes
+Amoxicillin,52,Rash,Yes
+paracetamol,28,Headache,No
+Ibuprofen,23,Dizziness,No
