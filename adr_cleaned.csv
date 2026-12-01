@@ -1,0 +1,13 @@
+drug,age,adverse_event,serious,age_group
+Amoxicillin,52.0,Rash,Yes,Older
+Amoxicillin,34.0,Nausea,No,Young
+Amoxicillin,45.0,Stomach pain,No,Older
+Paracetamol,45.0,Rash,Yes,Older
+Paracetamol,28.0,Headache,No,Young
+Paracetamol,67.0,Nausea,No,Older
+Ibuprofen,41.0,Stomach pain,No,Young
+Ibuprofen,58.0,Rash,No,Older
+Ibuprofen,23.0,Dizziness,No,Young
+Metformin,45.0,Vomiting,Yes,Older
+Metformin,72.0,Diarrhoea,No,Older
+Atorvastatin,45.0,Itching,Yes,Older
